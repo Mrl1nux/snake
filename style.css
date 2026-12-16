@@ -1,0 +1,21 @@
+/* codigo de snake dise;o */
+
+#juegocontainer{
+text-align: center;
+}
+#juego {
+  border: 3px solid;
+}
+#puntuaciontexto {
+  font-family: 'Permanent Marker', cursive;
+  font-size: 100px;
+}
+#reiniciar {
+  font-family: 'Permanent Marker', cursive;
+  font-size: 22px;
+  width: 100px;
+  height: 50px;
+  border: 4px solid;
+  border-radius: 15px;
+  cursor: pointer;
+}
